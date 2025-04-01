@@ -163,7 +163,7 @@ Practical Example
     Record results (pass/fail) with screenshots
     Create bugs for any failures
 
-Best Practices
+## Best Practices
 
     Test Case Design:
         Keep Test Cases atomic and focused
@@ -197,7 +197,7 @@ what is the creation order? Test plane, test case, test suit, test execution?
 Xray Testing Creation Order: Best Practice Workflow
 Recommended Creation Order in Xray
 
-The most logical and efficient order for creating testing artifacts in Xray is:
+## The most logical and efficient order for creating testing artifacts is:
 
     Test Cases (first)
     Test Sets (second)
@@ -205,6 +205,7 @@ The most logical and efficient order for creating testing artifacts in Xray is:
     Test Execution (last)
 
 Why This Order Makes Sense
+
 1️⃣ First: Create Test Cases
 
     Test Cases are the fundamental building blocks
@@ -240,15 +241,16 @@ Example: Create a "Release 2.0 Test Plan" that includes authentication, checkout
 
 Example: Create "Sprint 5 Authentication Testing" Test Execution that includes the User Authentication Test Set
 
-Complete Workflow Example in Xray
-Phase 1: Test Case Creation
+## Complete Workflow Example
+
+### Phase 1: Test Case Creation
 
 1. Create Test Case: "TC-01: Verify user login with valid credentials"
 2. Create Test Case: "TC-02: Verify user login fails with invalid credentials"
 3. Create Test Case: "TC-03: Verify password reset functionality"
 4. Create Test Case: "TC-04: Verify user registration process"
 
-Phase 2: Test Set Organization
+### Phase 2: Test Set Organization
 
 1. Create Test Set: "TS-AUTH: Authentication Tests"
    - Add TC-01, TC-02, TC-03, TC-04
@@ -256,7 +258,7 @@ Phase 2: Test Set Organization
 2. Create Test Set: "TS-SMOKE: Smoke Test Suite"
    - Add TC-01, TC-04 (critical flows only)
 
-Phase 3: Test Plan Development
+### Phase 3: Test Plan Development
 
 1. Create Test Plan: "TP-REL2: Release 2.0 Test Plan"
    - Link to requirements/user stories
@@ -264,7 +266,7 @@ Phase 3: Test Plan Development
    - Add additional individual Test Cases as needed
    - Define testing scope, approach, and schedule
 
-Phase 4: Test Execution Creation
+### Phase 4: Test Execution Creation
 
 1. Create Test Execution: "TX-SP5: Sprint 5 Testing"
    - Add Test Set: TS-SMOKE (for initial validation)
@@ -299,7 +301,7 @@ You might:
     Have an overall Test Plan
     Create Test Executions frequently (e.g., daily or per build)
 
-Best Practices for Creation Order
+## Best Practices for Creation Order
 
     Create reusable Test Cases with clear steps and expected results
     Organize Test Sets logically by feature, module, or testing type
@@ -310,8 +312,10 @@ Following this creation order (Test Cases → Test Sets → Test Plan → Test E
 what it the best practice creating a test description
 Best Practices for Writing Effective Test Case Descriptions in Xray
 
-A well-written test case description is crucial for clear communication and effective testing. Here's a comprehensive guide to creating high-quality test case descriptions in Xray:
-Essential Components of a Test Case Description
+A well-written test case description is crucial for clear communication and effective testing. Here's a comprehensive guide to creating high-quality test case descriptions:
+
+## Essential Components of a Test Case Description
+
 1. Title/Summary
 
     Clear, concise summary of what is being tested
@@ -319,6 +323,7 @@ Essential Components of a Test Case Description
     Should be unique and specific
 
 Example: ✅ "Verify user login with valid credentials" ❌ "Login test"
+
 2. Description Section
 
     Detailed explanation of what functionality is being tested
@@ -387,7 +392,7 @@ Test Data:
 - Password: Test@1234
 - Invalid password: wrongpass
 
-Best Practice Template for Xray Test Cases
+## Best Practice Template for Test Cases
 
 Title: [Action] [Function] [Condition]
 
@@ -485,11 +490,13 @@ Additional Information:
 - Security requirement: SEC-002
 - The error message should not specifically indicate which field is incorrect
 
-Do's and Don'ts for Test Case Descriptions
-Do's:
+## Do's and Don'ts for Test Case Descriptions
+
+### Do's:
 
 ✅ Use clear, specific action verbs (Click, Enter, Verify, etc.) ✅ Include specific test data values ✅ Write one action per test step ✅ Specify exact expected results ✅ Use consistent terminology ✅ Link to relevant requirements ✅ Include necessary screenshots or diagrams
-Don'ts:
+
+### Don'ts:
 
 ❌ Use vague terms like "check," "verify it works," "ensure proper function" ❌ Write test steps that combine multiple actions ❌ Use subjective results like "works correctly" or "looks good" ❌ Assume knowledge not included in the description ❌ Use technical jargon unnecessarily ❌ Include irrelevant information ❌ Write overly long descriptions
 Advanced Tips for Xray-Specific Test Descriptions
