@@ -17,8 +17,7 @@ Xray is a powerful test management extension for Jira that helps organize and tr
         Expected Results: What should happen for each step
         Test Data: Sample data needed for testing
    ```
-
-### How to use:
+How to use:
 
 Create Test Case > Add steps > Define expected results > Link to requirements
 
