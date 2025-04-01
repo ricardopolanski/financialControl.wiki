@@ -1,8 +1,8 @@
-# Understanding Testing Concepts in Xray for Jira Overview of Xray Testing Components
+Understanding Testing Concepts in Xray for Jira Overview of Xray Testing Components
 
 Xray is a powerful test management extension for Jira that helps organize and track your testing activities. Here's a comprehensive explanation of the key testing components in Xray and how they work together:
 
-# 1. **Test Cases**
+## 1. **Test Cases**
 
   Purpose: _The foundation of testing - defines what to test and how to test it._
 
