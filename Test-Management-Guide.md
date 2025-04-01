@@ -1,22 +1,22 @@
-Understanding Testing Concepts in Xray for Jira
-Overview of Xray Testing Components
+# Understanding Testing Concepts in Xray for Jira Overview of Xray Testing Components
 
 Xray is a powerful test management extension for Jira that helps organize and track your testing activities. Here's a comprehensive explanation of the key testing components in Xray and how they work together:
-1. Test Cases
 
-Purpose: The foundation of testing in Xray - defines what to test and how to test it.
+1. **Test Cases**
 
-What it is: A Test Case is a set of conditions, steps, and expected results designed to verify specific functionality or requirements.
+    **Purpose**: _The foundation of testing - defines what to test and how to test it._
 
-In Xray:
+    **What it is**: _A Test Case is a set of conditions, steps, and expected results designed to verify specific functionality or requirements._
 
-    Test Cases are specific Jira issue types
+   ```bash
+    Test Cases are specific issue types
     They contain:
         Objective: What feature/functionality is being tested
         Preconditions: Environment setup requirements
         Test Steps: Detailed step-by-step instructions
         Expected Results: What should happen for each step
         Test Data: Sample data needed for testing
+   ```
 
 How to use:
 
