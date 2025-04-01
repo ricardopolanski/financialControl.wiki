@@ -2,11 +2,11 @@
 
 Xray is a powerful test management extension for Jira that helps organize and track your testing activities. Here's a comprehensive explanation of the key testing components in Xray and how they work together:
 
-1. **Test Cases**
+# 1. **Test Cases**
 
-    **Purpose**: _The foundation of testing - defines what to test and how to test it._
+  Purpose: _The foundation of testing - defines what to test and how to test it._
 
-    **What it is**: _A Test Case is a set of conditions, steps, and expected results designed to verify specific functionality or requirements._
+  What it is: _A Test Case is a set of conditions, steps, and expected results designed to verify specific functionality or requirements._
 
    ```bash
     Test Cases are specific issue types
@@ -18,12 +18,12 @@ Xray is a powerful test management extension for Jira that helps organize and tr
         Test Data: Sample data needed for testing
    ```
 
-How to use:
+### How to use:
 
 Create Test Case > Add steps > Define expected results > Link to requirements
 
 Example Test Case:
-
+```bash
 Title: Verify User Login Functionality
 Objective: Ensure users can log in with valid credentials
 Preconditions: User account exists in system
@@ -34,22 +34,23 @@ Steps:
    Expected: Credentials are accepted
 3. Click login button
    Expected: User is authenticated and redirected to dashboard
+```
 
-2. Test Execution
+## 2. **Test Execution**
 
-Purpose: Records the actual execution of Test Cases - the "doing" part of testing.
+  Purpose: Records the actual execution of Test Cases - the "doing" part of testing.
 
-What it is: A Test Execution represents an instance of running one or more Test Cases, capturing results and evidence.
+  What it is: A Test Execution represents an instance of running one or more Test Cases, capturing results and evidence.
 
-In Xray:
-
-    Test Executions are Jira issues that track:
+    ```bash
+    Test Executions are issues that track:
         Which Test Cases were executed
         When they were run
         Who performed the testing
         What the results were (Pass/Fail/Blocked)
         Evidence (screenshots, logs, etc.)
         Environment details
+    ```
 
 How to use:
 
@@ -65,18 +66,17 @@ Example workflow:
     Set the overall Test Case status
     Complete the Test Execution when all tests are done
 
-3. Test Plan
+## 3. Test Plan
 
-Purpose: Organizes testing activities at a higher level - the "planning" part of testing.
+  Purpose: Organizes testing activities at a higher level - the "planning" part of testing.
 
-What it is: A Test Plan is a comprehensive document that outlines the testing strategy, objectives, schedule, and resources for a project or release.
-
-In Xray:
+  What it is: A Test Plan is a comprehensive document that outlines the testing strategy, objectives, schedule, and resources for a project or release.
 
     Test Plans link together:
         Requirements (what needs to be tested)
         Test Cases (how it will be tested)
         Test Executions (results of testing)
+
     They help track test coverage and progress
 
 How to use:
@@ -93,13 +93,11 @@ Test Executions: [Links to Test Executions]
 Schedule: April 15-30
 Resources: QA Team, Test environment
 
-4. Test Set
+## 4. Test Set
 
 Purpose: Groups related Test Cases for specific testing purposes - the "organizing" part of testing.
 
 What it is: A Test Set is a collection of Test Cases grouped together based on functionality, priority, or other criteria.
-
-In Xray:
 
     Test Sets help organize Test Cases into logical groups
     They can be reused across different Test Executions
@@ -109,14 +107,14 @@ How to use:
 
 Create Test Set > Add relevant Test Cases > Use in Test Executions
 
-Example Test Sets:
+  Example Test Sets:
 
-1. "Critical Path Tests" - Contains Test Cases for essential application flows
-2. "Payment Module Tests" - All Test Cases related to payment functionality
-3. "Regression Suite" - Test Cases to run after every code change
-4. "Smoke Tests" - Quick validation tests for build verification
+  1. "Critical Path Tests" - Contains Test Cases for essential application flows
+  2. "Payment Module Tests" - All Test Cases related to payment functionality
+  3. "Regression Suite" - Test Cases to run after every code change
+  4. "Smoke Tests" - Quick validation tests for build verification
 
-How These Components Work Together in Xray
+How These Components Work Together
 
 Here's a typical workflow showing how these components integrate:
 
@@ -137,28 +135,28 @@ Here's a typical workflow showing how these components integrate:
         Identify problematic areas based on test results
         Make data-driven decisions about release readiness
 
-Practical Example in Xray
+Practical Example
 
-Scenario: Your team is testing a new e-commerce checkout feature.
+  Scenario: Your team is testing a new e-commerce checkout feature.
 
-Test Plan: "Checkout Feature Testing - Release 2.0"
+  Test Plan: "Checkout Feature Testing - Release 2.0"
 
     Links to checkout-related user stories and requirements
     Overall testing strategy and schedule
 
-Test Cases:
+  Test Cases:
 
     "Verify item can be added to cart"
     "Verify cart total updates correctly"
     "Verify checkout process with valid credit card"
     "Verify checkout fails with expired credit card"
 
-Test Sets:
+  Test Sets:
 
     "Checkout Smoke Tests" (contains Test Cases 1, 3)
     "Checkout Regression Suite" (contains all Test Cases)
 
-Test Execution: "Checkout Feature Testing - Sprint 8"
+  Test Execution: "Checkout Feature Testing - Sprint 8"
 
     You create this when ready to test
     Add the "Checkout Smoke Tests" Test Set
@@ -166,7 +164,7 @@ Test Execution: "Checkout Feature Testing - Sprint 8"
     Record results (pass/fail) with screenshots
     Create bugs for any failures
 
-Best Practices for Using Xray
+Best Practices
 
     Test Case Design:
         Keep Test Cases atomic and focused
